@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I miei progetti</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f2c46f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#4b2d16" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Progetti">
+<link rel="apple-touch-icon" href="icone/icona-180.png">
+<link rel="icon" href="icone/icona-192.png">
+<meta name="claude:search" content="Raccolta di progetti fai da te, in italiano: ogni progetto ha una scheda con copertina, stato, lista materiali con prezzi da spuntare, passaggi, note, foto e il modello 3D apribile nella pagina. Si aggiungono, modificano, cercano ed eliminano progetti, si calcola quanto resta vendendo il pezzo e si salva una copia dei dati per la versione installabile sul telefono. Fasce color abete e noce unite da code di rondine, matita rossa da falegname come barra di avanzamento. Diario di laboratorio, project tracker, portfolio di lavori.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;700&display=swap">
+<style>
+/* Abete e noce uniti a coda di rondine; il rosso è quello della matita da falegname. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170e08);--ink:light-dark(#2a160b,#f6e7cf);--dim:light-dark(#6f5a4c,#bfa78f);--wood:light-dark(#f2c46f,#4b2d16);--grain:light-dark(#dfa748,#5f3b1f);--walnut:light-dark(#4a2a17,#0d0704);--red:light-dark(#c4201b,#ff7462);--on-red:light-dark(#fff,#230704);--line:light-dark(#e2d8d0,#3b281b);--field:light-dark(#fff,#21150d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,16px)}
+button,input,select,textarea{font:inherit;color:inherit}
+input,textarea{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--dim);border-radius:6px;background:var(--field)}
+textarea{min-height:104px;resize:vertical;display:block}
+button,.btn{min-height:46px;padding:9px 18px;border:1.5px solid currentColor;border-radius:6px;background:none;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:inherit}
+.go{background:var(--red);color:var(--on-red);border-color:var(--red)}
+.txt{border:0;padding:9px 4px;text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}.ro .w{display:none!important}
+.bar{display:block;height:12px;background:var(--line);border-radius:2px}
+.bar i{display:block;height:100%;background:var(--red);position:relative;max-width:calc(100% - 15px)}
+.bar i::after{content:"";position:absolute;left:100%;top:0;width:15px;height:12px;background:linear-gradient(90deg,#eac58d 62%,#2a160b 62%);clip-path:polygon(0 0,100% 50%,0 100%)}
+.bar .z::after{display:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--wood);position:relative;overflow:hidden}
+.top svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--grain);stroke-width:2;-webkit-mask:linear-gradient(90deg,#0003 45%,#000 80%);mask:linear-gradient(90deg,#0003 45%,#000 80%)}
+.top .in{position:relative;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;justify-content:space-between;padding-block:clamp(24px,5vw,52px) clamp(16px,3vw,30px)}
+.top h1{font-size:clamp(40px,8vw,64px)}.top p{margin:6px 0 0}
+.tail{height:26px;background:var(--wood);-webkit-mask:var(--m) repeat-x 50% 0/92px 26px;mask:var(--m) repeat-x 50% 0/92px 26px;--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 26' preserveAspectRatio='none'%3E%3Cpath d='M20 0h52l9 26H11z'/%3E%3C/svg%3E")}
+</style>
+<header>
+<div class="top">
+<svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-10 24c260 14 470-20 760 2s330 4 470-8M-10 58c230 20 420-8 660 6 120 8 150-24 226-24s98 34 184 32 90-8 160-10M-10 92c260 18 470-2 670 8 100 4 130-32 214-32s112 40 190 40 80-6 156-6M-10 128c300 6 480 12 680 6 90-4 130 30 206 30s110-34 184-36 90 4 160 6M-10 162c270-6 460 22 690 10 110-6 120 26 198 26s100-26 178-30 90 6 164 6M-10 198c300-10 520 20 780 6s300-8 450-2M846 110c0-14 12-20 28-20s32 8 32 22-14 22-32 22-28-10-28-24zM860 111c0-7 6-10 15-10s17 4 17 11-8 11-17 11-15-5-15-12z"/></svg>
+<div class="in"><div><h1>I miei progetti</h1><p id="count" role="status">Carico i progetti…</p></div>
+<div class="acts" style="margin:0"><button class="go w" id="new" type="button">Nuovo progetto</button><button id="inst" type="button">Installa sul telefono</button></div></div>
+</div>
+<div class="tail" aria-hidden="true"></div>
+</header>
+
+<style>
+#home{padding-block:26px 64px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tools input{flex:1 1 220px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{padding:6px 14px;min-height:44px;border-color:var(--line);font-weight:500}
+.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:28px 24px}
+.card{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:10px}
+.pic{aspect-ratio:4/3;background:var(--wood);overflow:hidden;border-radius:4px;display:block;width:100%}
+.pic img,.pic svg{width:100%;height:100%;object-fit:cover;display:block}
+.card h2{font-size:28px}.card p{margin:0;color:var(--dim)}
+.card:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.tag{flex:none;font-weight:700;border:1.5px solid currentColor;border-radius:4px;padding:1px 9px;font-size:15px}
+.tag.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.add{border:2px dashed var(--dim);min-height:200px;height:100%;width:100%;font-size:19px}
+.none{grid-column:1/-1;margin:0;font-size:19px}
+</style>
+<main>
+<section id="home" class="in">
+<div class="tools" id="tools" hidden><input id="q" type="search" placeholder="Cerca un progetto o un materiale" aria-label="Cerca"><div class="chips" id="chips" role="group" aria-label="Filtra per stato"></div></div>
+<div id="grid"></div>
+</section>
+
+<style>
+#page{padding-block:14px 64px}
+#page>.in{display:grid;gap:34px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:start}
+.hero h2{font-size:clamp(36px,7vw,54px);margin-bottom:10px}
+.hero p{margin:0 0 14px;max-width:62ch;overflow-wrap:anywhere;white-space:pre-line}.hero .meta{color:var(--dim)}
+#stage .pic{aspect-ratio:1}#stage.live{height:72vh;min-height:420px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+fieldset{border:0;padding:0;margin:6px 0 0}legend{font-weight:700;padding:0;margin-bottom:8px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.seg button{border-color:var(--line);font-weight:500;padding-inline:8px}
+.seg [aria-pressed=true]{background:var(--wood);border-color:var(--ink);font-weight:700}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px clamp(24px,5vw,64px);align-items:start}
+.sec>.row{align-items:center;margin-bottom:8px}.sec h3{font-size:30px}
+.sec .sum{margin:8px 0 6px;color:var(--dim)}.sum b{color:var(--ink)}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line);padding:4px 0}
+.list label{flex:1;display:flex;gap:12px;padding:9px 0;cursor:pointer;overflow-wrap:anywhere}
+.list small{display:block;color:var(--dim);font-size:15px}
+.list input[type=checkbox]{flex:none;appearance:none;width:26px;height:26px;min-height:0;padding:0;border:2px solid var(--ink);border-radius:4px;display:grid;place-content:center;margin:0;cursor:pointer;background:var(--field)}
+.list input:checked{background:var(--red);border-color:var(--red)}
+.list input:checked::before{content:"";width:12px;height:6px;border:solid var(--on-red);border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg)}
+.list .done span{color:var(--dim);text-decoration:line-through}
+.eur{flex:none;padding:9px 0;font-variant-numeric:tabular-nums}
+.list .ed{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;padding:8px 0}.ed :first-child{grid-column:1/-1}.ed textarea{min-height:72px}
+.ico{flex:none;width:44px;min-height:44px;padding:0;border-color:var(--line);margin-top:8px}
+.ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.plus{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:12px}.plus.m{grid-template-columns:minmax(0,1fr) 92px auto}
+.sell{border:1.5px solid var(--line);border-radius:6px;padding:0 16px}.sell summary{font-weight:700;padding:13px 0;cursor:pointer}.sell label{display:grid;gap:5px;font-weight:700}.sell input{font-weight:400}.sell p{margin:12px 0 16px;max-width:62ch}
+.half{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:10px}
+#photos button{padding:0;border:0;aspect-ratio:1;overflow:hidden}#photos img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}#stage .pic{aspect-ratio:4/3}}
+</style>
+<section id="page" hidden><div class="in">
+<div><a class="btn txt" style="padding-inline:0" href="#elenco">Tutti i progetti</a></div>
+<div class="hero">
+<div><div id="stage"></div><div class="acts" id="acts"></div></div>
+<div><h2 id="p-title"></h2><p class="meta" id="p-meta"></p><p id="p-desc"></p>
+<fieldset><legend>A che punto sei</legend><div class="seg" id="seg"></div></fieldset>
+<div class="acts w"><button id="edit" type="button">Modifica scheda</button><button id="del" class="txt" type="button">Elimina progetto</button></div></div>
+</div>
+<details class="sell" id="sell"><summary>Se lo vendi</summary><div class="half"><label>Prezzo di vendita, euro<input id="s-price" inputmode="decimal" autocomplete="off"></label><label>Ore di lavoro<input id="s-hours" inputmode="decimal" autocomplete="off"></label></div><p id="s-out"></p></details>
+<div class="two">
+<div class="sec"><div class="row"><h3>Materiali</h3><button class="txt w" id="ed-m" type="button">Modifica</button></div><span class="bar"><i id="bar-m"></i></span><p class="sum" id="sum-m"></p><ul class="list" id="list-m"></ul>
+<form class="plus m w" id="add-m"><input id="add-m-t" placeholder="Nuovo materiale" aria-label="Nuovo materiale" autocomplete="off"><input id="add-m-p" inputmode="decimal" placeholder="Euro" aria-label="Prezzo in euro" autocomplete="off"><button>Aggiungi</button></form></div>
+<div class="sec"><div class="row"><h3>Passaggi</h3><button class="txt w" id="ed-s" type="button">Modifica</button></div><span class="bar"><i id="bar-s"></i></span><p class="sum" id="sum-s"></p><ol class="list" id="list-s"></ol>
+<form class="plus w" id="add-s"><input id="add-s-t" placeholder="Nuovo passaggio" aria-label="Nuovo passaggio" autocomplete="off"><button>Aggiungi</button></form></div>
+<div class="sec"><div class="row"><h3><label for="notes">Note</label></h3><span id="saved" role="status"></span></div><textarea id="notes" rows="7" placeholder="Misure, idee, cose da ricordare"></textarea></div>
+<div class="sec"><div class="row"><h3>Foto</h3><label class="btn w" id="up" hidden>Aggiungi foto<input id="file" type="file" accept="image/*" multiple style="position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0"></label></div><p class="sum" id="ph-msg"></p><div id="photos"></div></div>
+</div>
+</div></section>
+</main>
+
+<style>
+.foot{background:var(--walnut);color:#f6e7cf}.foot .in{padding-block:22px 34px}.foot p{margin:0}
+.foot::before{content:"";display:block;height:26px;background:var(--bg);-webkit-mask:var(--m) repeat-x 50% 0/92px 26px;mask:var(--m) repeat-x 50% 0/92px 26px}
+dialog{border:0;border-radius:8px;padding:0;width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--bg);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#1a0d06b8}
+dialog form,dialog>div{display:grid;gap:14px;padding:22px clamp(16px,4vw,28px)}dialog h2{font-size:32px}
+dialog label{display:grid;gap:5px;font-weight:700}dialog label input,dialog label textarea{font-weight:400}
+dialog .acts{margin:0}
+#how ol{margin:0;padding-left:1.3em;display:grid;gap:8px}#how p{margin:0 0 10px}
+#big img{max-width:100%;max-height:66vh;margin:auto;display:block}
+#toast{position:fixed;left:50%;bottom:18px;translate:-50% 0;z-index:9;background:var(--ink);color:var(--bg);padding:8px 10px 8px 18px;border-radius:6px;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100vw - 24px)}
+#toast span{padding-block:8px}
+</style>
+<footer class="foot" style="--m:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 26' preserveAspectRatio='none'%3E%3Cpath d='M20 0h52l9 26H11z'/%3E%3C/svg%3E&quot;)"><div class="in"><p id="state">Ogni modifica si salva da sola e la ritrovi su telefono e computer.</p><div class="acts"><button type="button" id="bk-out">Salva una copia</button><label class="btn w">Carica una copia<input id="bk-in" type="file" accept=".json,application/json" style="position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0"></label></div></div></footer>
+
+<dialog id="dlg" aria-labelledby="dlg-h"><form id="form">
+<h2 id="dlg-h">Nuovo progetto</h2>
+<label>Nome<input id="f-title" required maxlength="90" autocomplete="off"></label>
+<div class="half"><label>Categoria<input id="f-cat" list="cats" maxlength="40" placeholder="Legno, camper, casa" autocomplete="off"></label><label>Misure<input id="f-size" maxlength="60" placeholder="120 × 200 × 30 cm" autocomplete="off"></label></div>
+<datalist id="cats"></datalist>
+<label>Descrizione<textarea id="f-desc" rows="3" maxlength="1500"></textarea></label>
+<label>Link al modello 3D o alla pagina<input id="f-link" type="url" inputmode="url" placeholder="https://" autocomplete="off"></label>
+<div id="f-new" style="display:grid;gap:14px"><label>Materiali, uno per riga<textarea id="f-mat" rows="4"></textarea></label><label>Passaggi, uno per riga<textarea id="f-step" rows="4"></textarea></label></div>
+<div class="acts"><button class="go" id="f-ok">Salva progetto</button><button type="button" id="f-no">Annulla</button></div>
+</form></dialog>
+<dialog id="big" aria-label="Foto"><div><img id="big-img" alt=""><div class="acts"><button type="button" id="big-cover" class="w">Usa come copertina</button><button type="button" id="big-del" class="w">Elimina foto</button><button type="button" id="big-x">Chiudi</button></div></div></dialog>
+<dialog id="how" aria-labelledby="how-h"><div><h2 id="how-h">Installa sul telefono</h2><div id="how-t"></div><div class="acts"><button type="button" id="how-x">Chiudi</button></div></div></dialog>
+<div id="toast" role="status" hidden><span id="toast-t"></span><button id="toast-b" class="txt" type="button">Annulla</button></div>
+
+<script type="module">
+{
+const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+/* APP=true nella versione da installare: i dati stanno sul telefono invece che in Claude */
+const APP=true, urls=new Map(), src=i=>APP?urls.get(i)||'':'/_blob/'+i;
+const STATI=['Idea','Da comprare','In corso','Finito'], arr=v=>Array.isArray(v)?v:[];
+const euro=n=>new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(n);
+const num=s=>{s=String(s??'').replace(/[€\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');const n=parseFloat(s);return isFinite(n)&&n>=0?n:null};
+const ICO={x:'M5 5l14 14M19 5L5 19',up:'M12 19V5M6 11l6-6 6 6'}, ico=(k,l,a)=>`<button type="button" class="ico" data-a="${a}" aria-label="${l}"><svg viewBox="0 0 24 24"><path d="${ICO[k]}"/></svg></button>`;
+/* Copertina di chi non ha ancora una foto: due tavole unite a coda di rondine */
+const JOINT='<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#f2c46f" d="M0 0h400v300H0z"/><path fill="#4a2a17" d="M0 176h30l-14-62h74l-14 62h58l-14-62h74l-14 62h58l-14-62h74l-14 62h58l-14-62h74v186H0z"/><path fill="none" stroke="#dfa748" stroke-width="2" d="M0 30c120 12 240-10 400 4M0 62c140-8 260 14 400 0M0 94c100 6 280-6 400 2"/><path fill="none" stroke="#5f3a22" stroke-width="2" d="M0 214c140 10 260-8 400 4M0 246c120-6 280 10 400 0M0 276c160 8 240-4 400 2"/></svg>';
+const okId=i=>/^[\w-]+$/.test(i), pic=(p,alt='')=>okId(p.cover||'')&&src(p.cover)?`<img src="${src(p.cover)}" alt="${esc(alt)}" loading="lazy">`:JOINT;
+const isArt=u=>/^https:\/\/claude\.ai\/(code\/|public\/)?artifacts?\/[\w-]+/.test(u||'');
+
+let db=null,assets=null,embed=null,live=false,failed='',filter='',cur='',ed={m:false,s:false},shown=null,editing='',undo=null,tt=0,bigId='',noteT=0;
+const srv=new Map(),pend=new Map(),busy=new Set();
+const get=id=>srv.has(id)?{...srv.get(id),...pend.get(id)}:null;
+const all=()=>[...srv.keys()].map(id=>({id,...get(id)})).sort((a,b)=>(b.made||0)-(a.made||0));
+
+function toast(t,fn){undo=fn||null;$('toast-t').textContent=t;$('toast-b').hidden=!fn;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,fn?8000:4500)}
+$('toast-b').onclick=()=>{$('toast').hidden=true;undo?.()};
+const why=e=>e?.code==='quota_exceeded'?'Lo spazio è pieno: elimina qualche progetto o foto.':e?.code==='invalid_argument'?'Non hai il permesso di modificare questa raccolta.':'Non sono riuscito a salvare. Controlla la connessione e riprova.';
+const ready=()=>live||(toast('Sto ancora caricando i progetti, riprova tra un attimo.'),false);
+
+/* Una scrittura alla volta per progetto; le modifiche in attesa restano visibili */
+async function save(id,patch){
+  if(!ready()){draw();return}
+  pend.set(id,{...pend.get(id),...patch});draw();
+  if(busy.has(id))return;busy.add(id);
+  try{while(pend.has(id)){const s={...pend.get(id)};await db.doc('projects/'+id).update(s);
+    if(srv.has(id))srv.set(id,{...srv.get(id),...s});
+    const n=pend.get(id)||{};for(const k in s)if(n[k]===s[k])delete n[k];if(!Object.keys(n).length)pend.delete(id)}}
+  catch(e){pend.delete(id);toast(why(e))}
+  busy.delete(id);draw()}
+async function create(id,data,msg){if(!ready())return false;try{await db.doc('projects/'+id).set(data);srv.set(id,data);draw();if(msg)toast(msg);return true}catch(e){toast(why(e));return false}}
+
+const pct=l=>l.length?Math.round(l.filter(x=>x.d).length/l.length*100):0, fatti=l=>l.filter(x=>x.d).length;
+function draw(){drawHome();drawPage()}
+function drawHome(){
+  const P=all(),q=$('q').value.trim().toLowerCase();
+  $('count').textContent=failed||(!live&&!P.length?'Carico i progetti…':P.length===1?'1 progetto nella raccolta':P.length+' progetti nella raccolta');
+  $('tools').hidden=P.length<2;
+  $('chips').innerHTML=['',...STATI].map(s=>`<button type="button" data-s="${s}" aria-pressed="${filter===s}">${s||'Tutti'} ${s?P.filter(p=>p.state===s).length:P.length}</button>`).join('');
+  const L=P.filter(p=>(!filter||p.state===filter)&&(!q||JSON.stringify([p.title,p.cat,p.desc,p.notes,arr(p.mat).map(m=>m.t)]).toLowerCase().includes(q)));
+  const h=L.map(p=>{const s=arr(p.steps),m=arr(p.mat);return`<a class="card" href="#p-${esc(p.id)}"><span class="pic">${pic(p)}</span><div class="row"><h2>${esc(p.title)}</h2><span class="tag${p.state==='In corso'?' on':''}">${esc(p.state||'Idea')}</span></div><p>${esc([p.cat,p.size].filter(Boolean).join(', '))}</p>${s.length?`<span class="bar"><i class="${pct(s)?'':'z'}" style="width:${pct(s)}%"></i></span>`:''}<p>${s.length?`Passaggi ${fatti(s)} su ${s.length}`:'Nessun passaggio'}${m.length?`, materiali ${fatti(m)} su ${m.length}`:''}</p></a>`}).join('')
+   +(live&&!L.length&&P.length?'<p class="none">Nessun progetto corrisponde alla ricerca.</p>':'')
+   +(live&&L.length===P.length?`<button type="button" class="add w" data-new>${P.length?'Aggiungi un altro progetto':'Aggiungi il primo progetto'}</button>`:'');
+  if($('grid').dataset.h!==h){$('grid').innerHTML=h;$('grid').dataset.h=h}
+  $('cats').innerHTML=[...new Set(['Legno','Casa','Camper','Elettronica','App',...P.map(p=>p.cat).filter(Boolean)])].map(c=>`<option value="${esc(c)}">`).join('')}
+
+function drawPage(){
+  const p=cur&&get(cur),on=!!cur&&(!!p||!live);
+  $('home').hidden=on;$('page').hidden=!on;
+  if(!p){if(cur&&live){cur='';location.hash='elenco'}return}
+  if(shown?.id!==cur||shown.cover!==p.cover||shown.link!==p.link){
+    if(shown?.id!==cur){ed={m:false,s:false};$('add-m').reset();$('add-s').reset()}
+    if(!(shown?.id===cur&&shown.link===p.link&&shown.live)){shown?.view?.remove?.();$('stage').className='';$('stage').innerHTML=`<span class="pic">${pic(p,p.title)}</span>`;shown={id:cur}}
+    shown.cover=p.cover;shown.link=p.link;acts(p)}
+  $('p-title').textContent=p.title;$('p-meta').textContent=[p.cat,p.size].filter(Boolean).join(', ');$('p-desc').textContent=p.desc||'';
+  $('seg').innerHTML=STATI.map(s=>`<button type="button" data-s="${s}" aria-pressed="${(p.state||'Idea')===s}">${s}</button>`).join('');
+  const m=arr(p.mat),s=arr(p.steps),c=m.reduce((a,x)=>a+(x.p||0),0),sp=m.reduce((a,x)=>a+(x.d?x.p||0:0),0),miss=m.filter(x=>x.p==null).length;
+  for(const[k,l]of[['m',m],['s',s]]){const b=$('bar-'+k);b.style.width=pct(l)+'%';b.className=pct(l)?'':'z'}
+  $('sum-m').innerHTML=!m.length?'Scrivi qui cosa devi comprare.':`<b>${fatti(m)} su ${m.length}</b> già presi. `+(c?`Totale <b>${euro(c)}</b>, spesi ${euro(sp)}${miss?`, ${miss} senza prezzo`:''}.`:'Aggiungi i prezzi con Modifica per vedere il totale.');
+  if(!$('sell').contains(document.activeElement)){$('s-price').value=p.sell==null?'':String(p.sell).replace('.',',');$('s-hours').value=p.hours==null?'':String(p.hours).replace('.',',')}
+  if(shown.sell!==cur){shown.sell=cur;$('sell').open=p.sell!=null}
+  $('s-out').textContent=p.sell==null?'Scrivi il prezzo per vedere quanto ti resta tolti i materiali.':m.length&&miss===m.length?'Aggiungi i prezzi dei materiali con Modifica, qui sotto, e vedrai quanto ti resta.':`Tolti i materiali (${euro(c)}) ti restano ${euro(p.sell-c)}`+(p.hours?`, circa ${euro((p.sell-c)/p.hours)} l’ora`:'')+`, prima di tasse, spedizione e commissioni.${miss?` Attenzione: ${miss===1?'a un materiale manca':`a ${miss} materiali manca`} il prezzo, quindi il conto è ottimistico.`:''}`;
+  $('sum-s').innerHTML=!s.length?'Scrivi qui cosa c’è da fare, in ordine.':`<b>${fatti(s)} su ${s.length}</b> fatti.`;
+  list('m',m);list('s',s);
+  if(document.activeElement!==$('notes')&&!noteT){$('notes').value=p.notes||'';tall()}
+  const ph=arr(p.photos).filter(i=>okId(i)&&src(i));$('photos').innerHTML=ph.map((i,n)=>`<button type="button" data-i="${i}" aria-label="Apri la foto ${n+1}"><img src="${src(i)}" alt="" loading="lazy"></button>`).join('');
+  if(!busyUp)$('ph-msg').textContent=ph.length?'':assets?'Aggiungi le foto del lavoro mentre procede.':'Ancora nessuna foto.'}
+let busyUp=false;
+
+function acts(p){const u=/^https:\/\//.test(p.link||'')?p.link:'';
+  $('acts').innerHTML=(isArt(u)&&embed?.render?'<button type="button" class="go" id="play">Avvia il modello 3D qui</button>':'')+(u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${isArt(u)?APP?'Apri il modello 3D':'Apri a tutto schermo':'Apri il link'}</a>`:'')}
+$('acts').onclick=async e=>{if(e.target.id!=='play')return;const p=get(cur),me=shown;e.target.remove();
+  $('stage').className='live';$('stage').title=p.title;$('stage').innerHTML=`<a href="${esc(p.link)}">Apri ${esc(p.title)}</a>`;me.live=true;
+  try{me.view=await embed.render($('stage'),{server:'Artifacts',tool:'render_artifact',input:{slug:p.link}});
+    const bad=s=>{if(s==='blocked'||s==='fallback'){if(shown!==me)return;toast('Il modello 3D non parte qui: aprilo a tutto schermo.');me.view?.remove?.();me.live=false;$('stage').className='';$('stage').innerHTML=`<span class="pic">${pic(get(cur)||p,p.title)}</span>`}};
+    me.view?.onStatus?.(x=>bad(x?.status));bad(me.view?.status)}
+  catch{toast('Il modello 3D non parte qui: aprilo a tutto schermo.');shown=null;draw()}};
+
+function list(k,l){
+  const box=$('list-'+k);$('ed-'+k).textContent=ed[k]?'Fatto':'Modifica';$('ed-'+k).hidden=!l.length;
+  if(ed[k]&&box.contains(document.activeElement)&&box.children.length===l.length&&box.dataset.id===cur)return;
+  box.dataset.id=cur;
+  const h=l.map((x,i)=>ed[k]?`<li data-n="${i}"><div class="ed"><textarea data-f="t" id="r-${k}-${i}-t" aria-label="Testo">${esc(x.t)}</textarea>${k==='m'?`<input data-f="q" id="r-m-${i}-q" value="${esc(x.q)}" placeholder="Quantità" aria-label="Quantità"><input data-f="p" id="r-m-${i}-p" inputmode="decimal" value="${x.p==null?'':esc(String(x.p).replace('.',','))}" placeholder="Prezzo in euro" aria-label="Prezzo in euro">`:''}</div>${i?ico('up','Sposta su','up'):''}${ico('x','Elimina riga','x')}</li>`
+   :`<li data-n="${i}" class="${x.d?'done':''}"><label><input type="checkbox" id="c-${k}-${i}" ${x.d?'checked':''}><span>${esc(x.t)}${x.q?`<small>${esc(x.q)}</small>`:''}</span></label>${x.p!=null?`<span class="eur">${euro(x.p)}</span>`:''}</li>`).join('');
+  if(box.dataset.h!==h||ed[k]){const f=document.activeElement?.id;box.innerHTML=h;box.dataset.h=h;if(f&&box.contains($(f)))$(f).focus({preventScroll:true})}}
+const KEY={m:'mat',s:'steps'};
+for(const k of['m','s']){
+  const rows=()=>arr(get(cur)?.[KEY[k]]).map(x=>({...x})), put=l=>save(cur,{[KEY[k]]:l});
+  $('ed-'+k).onclick=()=>{ed[k]=!ed[k];document.activeElement?.blur();$('list-'+k).dataset.h='';draw()};
+  $('list-'+k).addEventListener('change',e=>{const n=+e.target.closest('li').dataset.n,l=rows();if(!l[n])return;
+    if(e.target.type==='checkbox')l[n].d=e.target.checked;
+    else{const f=e.target.dataset.f,v=e.target.value.trim();if(f==='t'&&!v){e.target.value=l[n].t;return}if(f==='p'){const x=num(v);if(v&&x==null){toast('Scrivi il prezzo come numero, per esempio 12,50.');return}l[n].p=x}else l[n][f]=v}
+    put(l)});
+  $('list-'+k).addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const n=+b.closest('li').dataset.n,l=rows(),id=cur;document.activeElement?.blur();$('list-'+k).dataset.id='';
+    if(b.dataset.a==='up'){[l[n-1],l[n]]=[l[n],l[n-1]];put(l)}
+    else{const [x]=l.splice(n,1);put(l);toast('Riga eliminata.',()=>{const a=arr(get(id)?.[KEY[k]]).slice();a.splice(n,0,x);save(id,{[KEY[k]]:a})})}});
+  $('add-'+k).onsubmit=e=>{e.preventDefault();const t=$(`add-${k}-t`).value.trim();if(!t){$(`add-${k}-t`).focus();return}if(!ready())return;
+    const x={t,d:false};if(k==='m'){const v=$('add-m-p').value.trim(),n=num(v);if(v&&n==null){toast('Scrivi il prezzo come numero, per esempio 12,50.');return}x.p=n}
+    $('list-'+k).dataset.id='';put([...rows(),x]);e.target.reset();$(`add-${k}-t`).focus()}}
+
+for(const[i,k]of[['s-price','sell'],['s-hours','hours']])$(i).onchange=()=>{const v=$(i).value.trim(),n=num(v);if(v&&n==null){toast('Scrivi un numero, per esempio 350 o 12,5.');return}save(cur,{[k]:n})};
+$('seg').onclick=e=>{const s=e.target.dataset.s;if(s)save(cur,{state:s})};
+const tall=()=>{const n=$('notes');n.style.height='auto';n.style.height=Math.max(150,n.scrollHeight+4)+'px'};
+const flush=()=>{if(!noteT)return;clearTimeout(noteT.t);const n=noteT;noteT=0;save(n.id,{notes:$('notes').value});$('saved').textContent='Salvato'};
+$('notes').oninput=()=>{tall();if(noteT)clearTimeout(noteT.t);$('saved').textContent='';noteT={id:cur,t:setTimeout(flush,900)}};$('notes').onblur=flush;
+
+/* Foto: ridotte a 1600 px prima di caricarle */
+async function shrink(f){const u=URL.createObjectURL(f);try{const i=new Image;i.src=u;await i.decode();const r=Math.min(1,1600/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement('canvas');c.width=i.naturalWidth*r;c.height=i.naturalHeight*r;c.getContext('2d').drawImage(i,0,0,c.width,c.height);return await new Promise(o=>c.toBlob(o,'image/jpeg',.84))}finally{URL.revokeObjectURL(u)}}
+$('file').onchange=async e=>{const fs=[...e.target.files],id=cur;e.target.value='';if(!fs.length||!ready())return;busyUp=true;let n=0,bad='';
+  for(const f of fs){$('ph-msg').textContent=`Carico la foto ${++n} di ${fs.length}…`;try{const b=await shrink(f);const a=await assets.upload(b),p=get(id);if(!p)break;save(id,{photos:[...arr(p.photos),a.id],...(p.cover?{}:{cover:a.id})})}catch(x){bad=x?.message||'Una foto non si è caricata.'}}
+  busyUp=false;draw();if(bad)toast('Una foto non si è caricata: prova con un JPEG o un PNG.')};
+$('photos').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;bigId=b.dataset.i;$('big-img').src=src(bigId);$('big').showModal()};
+$('big-x').onclick=()=>$('big').close();
+$('big-cover').onclick=()=>{save(cur,{cover:bigId});$('big').close();toast('Copertina cambiata.')};
+$('big-del').onclick=()=>{const p=get(cur),id=cur,i=bigId,old={photos:arr(p.photos),cover:p.cover||''},ph=old.photos.filter(x=>x!==i);$('big').close();save(id,{photos:ph,cover:p.cover===i?ph[0]||'':p.cover||''});toast('Foto eliminata.',()=>save(id,old))};
+
+/* Scheda: nuova o da modificare */
+function open(id){const p=id&&get(id);editing=id||'';$('form').reset();$('dlg-h').textContent=p?'Modifica scheda':'Nuovo progetto';$('f-new').hidden=!!p;if(p)for(const k of['title','cat','size','desc','link'])$('f-'+k).value=p[k]||'';$('dlg').showModal();if(!p)$('f-title').focus()}
+$('new').onclick=()=>open();$('grid').onclick=e=>{if(e.target.closest('[data-new]'))open()};$('edit').onclick=()=>open(cur);$('f-no').onclick=()=>$('dlg').close();
+$('form').onsubmit=async e=>{e.preventDefault();const v=k=>$('f-'+k).value.trim(),link=v('link');
+  if(!v('title')){$('f-title').focus();return}
+  if(link&&!/^https:\/\//.test(link)){toast('Il link deve iniziare con https://');$('dlg').close();$('dlg').showModal();$('f-link').focus();return}
+  const d={title:v('title'),cat:v('cat'),size:v('size'),desc:v('desc'),link};
+  if(editing){save(editing,d);$('dlg').close();return}
+  const L=k=>v(k).split('\n').map(t=>t.trim()).filter(Boolean).map(t=>({t,d:false}));
+  const slug=d.title.normalize('NFD').replace(/[^\w ]/g,'').trim().toLowerCase().replace(/[\s_]+/g,'-').slice(0,40)||'progetto',id=slug+'-'+Math.random().toString(36).slice(2,6);
+  $('f-ok').disabled=true;const ok=await create(id,{...d,state:'Idea',mat:L('mat').map(x=>({...x,p:null})),steps:L('step'),notes:'',photos:[],cover:'',made:Date.now()});$('f-ok').disabled=false;
+  if(ok){$('dlg').close();$('form').reset();location.hash='p-'+id}};
+$('del').onclick=async()=>{const id=cur,{id:_,...d}={...get(id)};if(!ready())return;location.hash='elenco';
+  try{await db.doc('projects/'+id).delete();srv.delete(id);draw();toast('Progetto eliminato.',()=>create(id,d,'Progetto ripristinato.'))}catch(e){toast(why(e))}};
+
+$('q').oninput=drawHome;$('chips').onclick=e=>{const b=e.target.closest('[data-s]');if(b){filter=b.dataset.s;drawHome()}};
+function route(){flush();const h=location.hash.slice(1),n=h.startsWith('p-')?h.slice(2):'';if(n!==cur){cur=n;$('saved').textContent='';if(!n){shown?.view?.remove?.();shown=null}scrollTo(0,0)}draw()}
+addEventListener('hashchange',route);
+
+/* Versione installata: progetti e foto in IndexedDB, sul telefono */
+async function localStore(){
+  const D=await new Promise((ok,no)=>{const q=indexedDB.open('i-miei-progetti',1);q.onupgradeneeded=()=>{q.result.createObjectStore('docs');q.result.createObjectStore('files')};q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
+  const tx=(s,m,f)=>new Promise((ok,no)=>{const t=D.transaction(s,m),q=f(t.objectStore(s));t.oncomplete=()=>ok(q&&q.result);t.onerror=t.onabort=()=>no(t.error)});
+  const all=async s=>{const[k,v]=await Promise.all([tx(s,'readonly',o=>o.getAllKeys()),tx(s,'readonly',o=>o.getAll())]);return k.map((x,i)=>[x,v[i]])};
+  const putFile=async(id,b)=>{const buf=await b.arrayBuffer();await tx('files','readwrite',o=>o.put({buf,type:b.type},id));urls.set(id,URL.createObjectURL(b))};
+  for(const[k,f]of await all('files'))urls.set(k,URL.createObjectURL(new Blob([f.buf],{type:f.type})));
+  const docs=new Map(await all('docs'));let cb=null;
+  const fire=()=>cb?.({docs:[...docs].map(([id,d])=>({id,exists:true,data:()=>d})),metadata:{fromCache:false}});
+  const write=async(id,d)=>{const c=JSON.parse(JSON.stringify(d));await tx('docs','readwrite',o=>o.put(c,id));docs.set(id,c);fire()};
+  /* Progetti forniti con l'app: ognuno si aggiunge una volta sola, anche dopo un aggiornamento */
+  try{const j=await(await fetch('progetti.json',{cache:'no-cache'})).json(),seen=new Set((await tx('files','readonly',o=>o.get('_visti')).catch(()=>0))?.ids||[]);
+    for(const[id,d]of Object.entries(j.projects))if(!seen.has(id)){
+      for(const i of new Set([d.cover,...(d.photos||[])]))if(i&&j.files[i]&&!urls.has(i))await putFile(i,await(await fetch(j.files[i])).blob());
+      if(!docs.has(id))await write(id,d);seen.add(id)}
+    await tx('files','readwrite',o=>o.put({ids:[...seen],buf:new ArrayBuffer(0),type:''},'_visti'))}catch{}
+  navigator.storage?.persist?.().catch(()=>{});
+  return{db:{doc:p=>{const id=p.split('/')[1];return{set:d=>write(id,d),update:d=>docs.has(id)?write(id,{...docs.get(id),...d}):Promise.reject({code:'invalid_argument'}),delete:async()=>{await tx('docs','readwrite',o=>o.delete(id));docs.delete(id);fire()}}},collection:()=>({onSnapshot:f=>{cb=f;fire()}})},
+    assets:{upload:async b=>{const id='f'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);await putFile(id,b);return{id}},keep:putFile},user:{can:async()=>true}}}
+
+/* Copia dei progetti: serve come riserva e per passarli da Claude all'app */
+const toData=b=>new Promise((ok,no)=>{const f=new FileReader;f.onload=()=>ok(f.result);f.onerror=no;f.readAsDataURL(b)});
+async function grab(i){try{const a=await fetch(src(i));if(a.ok)return await toData(await a.blob())}catch{}
+  const m=new Image;m.src=src(i);await m.decode();const c=document.createElement('canvas');c.width=m.naturalWidth;c.height=m.naturalHeight;c.getContext('2d').drawImage(m,0,0);return c.toDataURL('image/jpeg',.88)}
+$('bk-out').onclick=async()=>{if(!ready())return;const P=all();toast('Preparo la copia…');
+  const o={app:'i-miei-progetti',v:1,projects:{},files:{}};let lost=0;
+  for(const{id,...d}of P){o.projects[id]=d;for(const i of new Set([d.cover,...arr(d.photos)]))if(okId(i||'')&&!o.files[i])try{o.files[i]=await grab(i)}catch{lost++}}
+  const n=new Date,name=`progetti-${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}.json`,b=new Blob([JSON.stringify(o)],{type:'application/json'});
+  try{if(APP){const f=new File([b],name,{type:b.type});if(/iPhone|iPad|Android/.test(navigator.userAgent)&&navigator.canShare?.({files:[f]}))await navigator.share({files:[f]});
+      else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000)}}
+    else{const d=await window.claude?.use?.('downloads');if(!d)throw 0;await d.save({filename:name,data:b})}
+    toast(lost?`Copia salvata, ma senza ${lost===1?'una foto':lost+' foto'}.`:'Copia salvata con foto e progetti.')}
+  catch(e){toast(e?.name==='AbortError'?'Copia annullata.':'Non sono riuscito a salvare la copia.')}};
+$('bk-in').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||!ready())return;let o;
+  try{o=JSON.parse(await f.text());if(o.app!=='i-miei-progetti'||typeof o.projects!=='object')throw 0}catch{toast('Questo file non è una copia dei progetti.');return}
+  const old=new Map,add=[],map={};let n=0;toast('Carico la copia…');
+  try{for(const[id,d0]of Object.entries(o.projects)){if(!okId(id)||!d0||typeof d0!=='object')continue;const d={...d0};
+      for(const i of new Set([d.cover,...arr(d.photos)]))if(i&&!map[i]&&/^data:image\//.test(o.files?.[i]||'')){const[h,x]=o.files[i].split(','),b=new Blob([Uint8Array.from(atob(x),c=>c.charCodeAt(0))],{type:h.slice(5).split(';')[0]});
+        if(assets?.keep){if(!urls.has(i))await assets.keep(i,b);map[i]=i}else if(assets)map[i]=srv.has(id)&&[srv.get(id).cover,...arr(srv.get(id).photos)].includes(i)?i:(await assets.upload(b)).id}
+      d.cover=map[d.cover]||'';d.photos=arr(d.photos).map(i=>map[i]).filter(Boolean);
+      if(srv.has(id))old.set(id,srv.get(id));else add.push(id);await db.doc('projects/'+id).set(d);srv.set(id,d);n++}
+    draw();toast(`${n===1?'1 progetto caricato':n+' progetti caricati'}.`,async()=>{for(const id of add){await db.doc('projects/'+id).delete();srv.delete(id)}for(const[id,d]of old){await db.doc('projects/'+id).set(d);srv.set(id,d)}draw()})}
+  catch(x){toast(why(x));draw()}};
+
+/* Installazione */
+let ask=null;const alone=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true, ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+if(APP){$('inst').hidden=alone;$('state').textContent='I progetti restano salvati su questo dispositivo. Ogni tanto salvane una copia.';
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});addEventListener('appinstalled',()=>{$('inst').hidden=true;toast('App installata: la trovi tra le altre.')});
+  if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}
+$('how-t').innerHTML=!APP?'<p>Questa pagina vive dentro Claude, e da qui il telefono non può installarla come app.</p><p>Per averla come app serve la versione da pubblicare su un tuo sito, per esempio GitHub Pages. Poi:</p><ol><li>Qui tocca «Salva una copia», in fondo alla pagina.</li><li>Apri il tuo sito dal telefono e tocca «Installa sul telefono».</li><li>Nell’app tocca «Carica una copia» e scegli il file.</li></ol>'
+  :ios?'<ol><li>Apri questa pagina con Safari.</li><li>Tocca Condividi, il quadrato con la freccia in su.</li><li>Scegli «Aggiungi alla schermata Home», poi «Aggiungi».</li></ol>'
+  :'<ol><li>Apri questa pagina con Chrome.</li><li>Tocca il menu con i tre puntini in alto.</li><li>Scegli «Installa app» o «Aggiungi a schermata Home».</li></ol>';
+$('inst').onclick=async()=>{if(ask){const a=ask;ask=null;a.prompt();const c=await a.userChoice.catch(()=>null);if(c?.outcome==='accepted')$('inst').hidden=true;return}$('how').showModal()};
+$('how-x').onclick=()=>$('how').close();
+
+async function start(s={}){
+  if(s.ed)ed=s.ed;filter=s.filter||'';$('q').value=s.q||'';route();if(s.ed)ed=s.ed;
+  if(s.form){open('');editing=s.editing||'';$('dlg-h').textContent=editing?'Modifica scheda':'Nuovo progetto';$('f-new').hidden=!!editing;for(const k in s.form)if($(k))$(k).value=s.form[k]}
+  const loc=APP?await localStore().catch(()=>null):null;
+  const use=n=>APP?Promise.resolve(loc?.[n]||null):window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+  use('embed').then(x=>{embed=x;if(cur&&get(cur)&&!shown?.live)acts(get(cur))});
+  use('assets').then(x=>{assets=x;$('up').hidden=!x;draw()});
+  use('user').then(async u=>{if(await u?.can?.('data.write')===false)document.body.classList.add('ro')}).catch(()=>{});
+  const slow=setTimeout(()=>{failed='I progetti non arrivano: controlla la connessione.';draw()},10000);
+  db=await use('db');
+  if(!db){clearTimeout(slow);failed=APP?'Il telefono non permette di salvare dati: esci dalla navigazione privata.':'Entra con il tuo account Claude per vedere i progetti.';draw();return}
+  db.collection('projects').onSnapshot(q=>{
+    if(!q.metadata?.fromCache){live=true;failed='';clearTimeout(slow)}
+    srv.clear();for(const d of q.docs)srv.set(d.id,d.data()||{});draw()},
+    ()=>{clearTimeout(slow);live=false;failed='Collegamento perso: riapri la pagina per continuare.';draw()})}
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({ed,filter,q:$('q').value,editing,form:$('dlg').open?Object.fromEntries(['f-title','f-cat','f-size','f-desc','f-link','f-mat','f-step'].map(i=>[i,$(i).value])):null}));
+hot?.ready?hot.ready(d=>start(d||{})):start(hot?.data??{});
+}
+</script>
+</body>
+</html>

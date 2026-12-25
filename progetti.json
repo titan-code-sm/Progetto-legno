@@ -1,0 +1,631 @@
+{
+ "v": 1,
+ "projects": {
+  "libreria-incastri": {
+   "title": "Libreria a incastri da salotto",
+   "cat": "Legno",
+   "size": "120 × 200 × 30 cm",
+   "state": "Idea",
+   "desc": "Libreria in abete lamellare da 28 mm: i ripiani attraversano i fianchi con tenoni passanti bloccati da cunei in noce, e i montanti sfalsati si infilano da dietro nelle canalette.",
+   "link": "https://claude.ai/artifact/GH59ixgidcDZJHsdXX3rsA",
+   "cover": "foto-libreria-incastri",
+   "photos": [
+    "foto-libreria-incastri"
+   ],
+   "notes": "Pesa circa 42 kg: spostarla sempre in due.\nSenza le viti a muro si ribalta con poco: non lasciarla mai in piedi da sola e fissarla prima di metterci i libri.\nMassimo 50 kg per ripiano, i libri più pesanti in basso. Nessuno deve salirci.\nPrima di comprare tasselli e viti: capire se il muro è pieno, in mattone forato o in cartongesso.\nSe le tavole non sono da 28 mm, cambiare \"Spessore tavole\" nel modello 3D prima di tagliare.",
+   "mat": [
+    {
+     "t": "Tavola lamellare di abete 28 × 300 × 2000 mm",
+     "q": "8 tavole, piane e con le teste in squadra",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Listello di noce 60 × 4 mm, lungo 1 m",
+     "q": "2, per i cunei (va bene anche faggio)",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Colla vinilica D3 a presa lenta",
+     "q": "750 g",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Carta abrasiva grana 80, 120 e 240",
+     "q": "5 fogli per grana",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vernice all'acqua trasparente opaca per mobili",
+     "q": "2,5 litri, per tre mani",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vite 6 × 90 mm tutto filetto",
+     "q": "2, testa piana sotto fino a Ø 14 mm",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Tassello universale in nylon Ø 8 × 65 mm",
+     "q": "2, da scegliere secondo il tipo di muro",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Tappo tondo in noce Ø 15 × 8 mm",
+     "q": "2, per coprire le viti",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Listelli di scarto 40 × 40 mm, lunghi 400 mm",
+     "q": "4, per tenerla sollevata mentre lavori",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Zeppe sottili per livellare i mobili",
+     "q": "1 confezione, se il pavimento non è in piano",
+     "p": null,
+     "d": false
+    }
+   ],
+   "steps": [
+    {
+     "t": "Misura lo spessore vero delle tavole e il battiscopa",
+     "d": false
+    },
+    {
+     "t": "Controlla che muro hai: pieno, forato o cartongesso",
+     "d": false
+    },
+    {
+     "t": "Segna i pezzi sulle tavole e tagliali a misura",
+     "d": false
+    },
+    {
+     "t": "Prova un incastro su uno scarto",
+     "d": false
+    },
+    {
+     "t": "Fianchi: canalette, mortase passanti, piede e curva",
+     "d": false
+    },
+    {
+     "t": "Ripiani: tenoni, canalette dei montanti e fessure per i cunei",
+     "d": false
+    },
+    {
+     "t": "Traverse, montanti e cunei in noce",
+     "d": false
+    },
+    {
+     "t": "Montaggio a secco completo, in due",
+     "d": false
+    },
+    {
+     "t": "Incolla ripiani e traverse, poi chiudi con il fianco destro",
+     "d": false
+    },
+    {
+     "t": "Stringi i morsetti, controlla la squadra e batti i cunei",
+     "d": false
+    },
+    {
+     "t": "Infila i montanti da dietro e lascia asciugare 24 ore",
+     "d": false
+    },
+    {
+     "t": "Rifila i cunei, carteggia e vernicia da coricata, tre mani",
+     "d": false
+    },
+    {
+     "t": "In due: alzala, segna i fori, poi coricala di nuovo e fora il muro",
+     "d": false
+    },
+    {
+     "t": "In due: avvitala al muro e chiudi i fori con i tappi",
+     "d": false
+    },
+    {
+     "t": "Riempila partendo dal basso, massimo 50 kg per ripiano",
+     "d": false
+    }
+   ],
+   "made": 1798183061555
+  },
+  "libreria-orientale": {
+   "title": "Libreria orientale a coda di rondine",
+   "cat": "Legno",
+   "size": "160 × 90 × 30 cm",
+   "state": "Idea",
+   "desc": "Libreria bassa in stile giapponese, in abete lamellare da 28 mm: cassa scura con le code di rondine in vista agli angoli, ripiani chiari sfalsati e due mensole sospese al centro, su una base ad arco.",
+   "link": "https://claude.ai/artifact/FZsYhke5bCdgVvH3mRihWq",
+   "cover": "foto-libreria-orientale",
+   "photos": [
+    "foto-libreria-orientale"
+   ],
+   "notes": "Pesa circa 36 kg: spostarla sempre in due, mai prendendola dai ripiani sospesi.\nVa avvitata al muro con tutte e due le viti prima di metterci qualcosa: da sola si ribalta con poco.\nPesi massimi: 40 kg sul piano, 30 kg su ogni ripiano laterale e vano in basso, 20 kg su ognuna delle due mensole sospese.\nNon è una panca né un gradino.\nTV solo se tutti i piedi stanno per intero sul piano, fissata al muro con la sua cinghia antiribaltamento.\nSe le tavole non sono da 28 mm, cambiare lo spessore nel modello 3D prima di tagliare.",
+   "mat": [
+    {
+     "t": "Tavola lamellare di abete 28 × 300 × 2000 mm",
+     "q": "6 tavole, piane e con le teste in squadra",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Listello di abete piallato 40 × 60 mm, lungo 1 m",
+     "q": "1, per il listello curvo",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Colla vinilica D3 a presa lenta",
+     "q": "750 g",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Mordente all'acqua color noce scuro",
+     "q": "500 ml, per cassa, base e listello curvo",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vernice all'acqua trasparente opaca per mobili",
+     "q": "2,5 litri, per tre mani",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Carta abrasiva grana 80, 120 e 240",
+     "q": "5 fogli per grana",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Nastro di carta da mascheratura, 25 mm",
+     "q": "1, per coprire code e canalette",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Spina in faggio Ø 10 × 40 mm",
+     "q": "4, tra base e cassa",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vite 6 × 90 mm tutto filetto",
+     "q": "2, testa piana sotto fino a Ø 14 mm",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Tassello universale in nylon Ø 8 × 65 mm",
+     "q": "2, da scegliere secondo il tipo di muro",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Tappo tondo in noce Ø 15 × 8 mm",
+     "q": "2, per coprire le viti",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Listelli di scarto 40 × 40 mm, lunghi 400 mm",
+     "q": "4, per tenerla sollevata mentre lavori",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Zeppe sottili per livellare i mobili",
+     "q": "1 confezione, se il pavimento non è in piano",
+     "p": null,
+     "d": false
+    }
+   ],
+   "steps": [
+    {
+     "t": "Misura lo spessore vero delle tavole e il battiscopa",
+     "d": false
+    },
+    {
+     "t": "Controlla che muro hai: pieno, forato o cartongesso",
+     "d": false
+    },
+    {
+     "t": "Segna i pezzi sulle tavole e tagliali a misura",
+     "d": false
+    },
+    {
+     "t": "Prova canaletta e coda di rondine su due scarti",
+     "d": false
+    },
+    {
+     "t": "Base: code del fronte, arco, canalette e fori per le spine",
+     "d": false
+    },
+    {
+     "t": "Fianchi, cappello e fondo: code agli angoli e canalette",
+     "d": false
+    },
+    {
+     "t": "Montanti, ripiani e montantini: code alle teste, tavola stretta nella morsa e al banco",
+     "d": false
+    },
+    {
+     "t": "Listello curvo e traversa a muro",
+     "d": false
+    },
+    {
+     "t": "Monta la base e lascia asciugare 24 ore",
+     "d": false
+    },
+    {
+     "t": "Prova a secco tutto il mobile, in due",
+     "d": false
+    },
+    {
+     "t": "Incolla la cassa, controlla la squadra e aspetta 24 ore",
+     "d": false
+    },
+    {
+     "t": "Pareggia le code e arrotonda gli spigoli ad almeno 3 mm",
+     "d": false
+    },
+    {
+     "t": "Scurisci cassa, base e listello; vernicia chiari montanti e ripiani",
+     "d": false
+    },
+    {
+     "t": "Infila montanti e ripiani, colla solo sugli ultimi 8 cm davanti",
+     "d": false
+    },
+    {
+     "t": "Metti la base in piano, poi in due appoggia la cassa e segna il muro",
+     "d": false
+    },
+    {
+     "t": "Corica la cassa e fora il muro",
+     "d": false
+    },
+    {
+     "t": "In due: avvitala al muro con tutte e due le viti e chiudi i fori",
+     "d": false
+    },
+    {
+     "t": "Riempila partendo dal basso, rispettando i pesi nelle note",
+     "d": false
+    }
+   ],
+   "made": 1798185082795
+  },
+  "tavolino-cunei": {
+   "title": "Tavolino smontabile a cunei",
+   "cat": "Da vendere",
+   "size": "100 × 55 × 42 cm",
+   "state": "Idea",
+   "desc": "Tavolino da salotto in rovere e noce che si monta con un mazzuolo, senza colla né viti: il ripiano passa nelle gambe, le aggancia e quattro cunei in noce lo bloccano. Smontato sta in una scatola piatta di circa 107 × 62 × 13 cm.",
+   "link": "https://claude.ai/artifact/PUt3fx6U47uztXmSHLkyK2",
+   "cover": "foto-tavolino-cunei",
+   "photos": [
+    "foto-tavolino-cunei"
+   ],
+   "notes": "CONTI (prezzi visti online a dicembre 2026, da rifare con i tuoi preventivi)\nTavolini in rovere massello in vendita: circa 320-525 €.\nRovere lamellare da 26-27 mm: circa 145-256 € al m². Per un tavolino ne serve un pannello da 1,8 m², quindi circa 260-460 €.\nComprando il legno al dettaglio il margine è poco o niente: chiedi il prezzo a una segheria o a un ingrosso, oppure vendilo più caro come pezzo fatto a mano e smontabile.\nDagli avanzi di un tavolino esce il rovere per un orologio.\n\nUSO, da scrivere anche nel foglio per il cliente\n50 kg ben distribuiti sul piano, 15 kg sul ripiano. Non è una panca né un gradino: con una persona sull'estremità si ribalta.\nCunei da ribattere dopo le prime settimane, a ogni stagione e prima di spostarlo: se sono lenti il ripiano si sgancia e libera le gambe.\nSi sposta in due, prendendolo dal piano.\n\nSPEDIZIONE\nScatola circa 107 × 62 × 13 cm, circa 23 kg: controlla i limiti del corriere.",
+   "mat": [
+    {
+     "t": "Pannello lamellare di rovere massiccio 27 × 600 × 3000 mm",
+     "q": "1 per tavolino, già calibrato (vanno bene 26-29 mm)",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Tavoletta di noce piallata 90 × 18 mm, lunga 500 mm",
+     "q": "1, per quattro cunei più uno di scorta",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "MDF 12 mm, circa 500 × 700 mm",
+     "q": "1, per le due dime che riusi sempre",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vernice all'acqua opaca per mobili",
+     "q": "1 litro, tre mani, resistente a liquidi e macchie",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Carta abrasiva grana 80, 120, 180 e 240",
+     "q": "5 fogli per grana",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Nastro biadesivo da falegname, 25 mm",
+     "q": "1, per fermare le dime",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Nastro di carta da mascheratura, 25 mm",
+     "q": "1, per coprire gli incastri",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Feltrini adesivi Ø 25 mm",
+     "q": "8: quattro sotto i piedi, quattro di ricambio",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Scatola di cartone a doppia onda",
+     "q": "1 per spedizione, interno circa 106 × 61 × 12 cm",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Polietilene espanso 3 mm, largo 1 m",
+     "q": "circa 6 metri per tavolino, più 8 angolari e nastro",
+     "p": null,
+     "d": false
+    }
+   ],
+   "steps": [
+    {
+     "t": "Misura lo spessore vero del rovere e correggilo nel modello",
+     "d": false
+    },
+    {
+     "t": "Chiedi due preventivi per il rovere e scrivi qui i prezzi",
+     "d": false
+    },
+    {
+     "t": "Fai le due dime in MDF: gamba, tacca e angoli",
+     "d": false
+    },
+    {
+     "t": "Segna e taglia i pezzi dal pannello, tieni gli avanzi",
+     "d": false
+    },
+    {
+     "t": "Prova canaletta e coda su due sfridi",
+     "d": false
+    },
+    {
+     "t": "Piano: due canalette sotto, angoli, smusso largo e spigoli",
+     "d": false
+    },
+    {
+     "t": "Gambe: coda in testa, profilo con la dima e mortasa a T",
+     "d": false
+    },
+    {
+     "t": "Ripiano: angoli, bordi e quattro tacche",
+     "d": false
+    },
+    {
+     "t": "Cunei in noce, tagliati a mano",
+     "d": false
+    },
+    {
+     "t": "Prova a secco completa",
+     "d": false
+    },
+    {
+     "t": "Vernicia in tre mani, con gli incastri coperti",
+     "d": false
+    },
+    {
+     "t": "Monta capovolto: gambe, ripiano, cunei interni, cunei esterni",
+     "d": false
+    },
+    {
+     "t": "Giralo in due e controlla che non si muova",
+     "d": false
+    },
+    {
+     "t": "Smontalo e imballalo piatto, con il foglio per il cliente",
+     "d": false
+    },
+    {
+     "t": "Fai le foto, da montato e da smontato",
+     "d": false
+    },
+    {
+     "t": "Chiedi al commercialista o all'ufficio attività cosa ti serve per vendere",
+     "d": false
+    },
+    {
+     "t": "Vendi i primi due, poi decidi se farne una serie",
+     "d": false
+    }
+   ],
+   "made": 1798196451557
+  },
+  "orologio-parete": {
+   "title": "Orologio da parete a incastri",
+   "cat": "Da vendere",
+   "size": "Ø 32 cm, spesso 2,6 cm",
+   "state": "Idea",
+   "desc": "Orologio tondo in rovere: due tavole unite da farfalle in noce, che segnano anche le 12, le 3, le 6 e le 9. Otto tacche sottili in noce per le altre ore. Dietro ha la tasca per il motore e un'asola per appenderlo.",
+   "link": "https://claude.ai/artifact/FDLWT3V8CvAqrU5GgNfpLs",
+   "cover": "foto-orologio-parete",
+   "photos": [
+    "foto-orologio-parete"
+   ],
+   "notes": "PRIMA DI TAGLIARE: misura il motore\nConta solo la parte filettata in ottone. Sotto gli 8 mm il motore non va bene, oltre i 20 mm il dado sporge troppo.\nLegno davanti al motore: filetto meno 4 mm, al massimo 8 mm (6 se il corpo è spesso 18 mm).\nCorpo fino a 62 × 62 × 18 mm. Lancetta dei minuti fino a 120 mm: il quadrante resta com'è. Fino a 130 mm si allarga da solo.\nScrivi le misure nel modello 3D: tasca e foro si aggiornano.\n\nCONTI (prezzi visti online a dicembre 2026)\nOrologi in legno fatti a mano in vendita: circa 40-150 €.\nIl rovere può venire dagli avanzi del tavolino. I listelli di noce bastano per 4 orologi.\n\nPesa circa 1,4 kg.",
+   "mat": [
+    {
+     "t": "Motore per orologio con dado e lancette",
+     "q": "1, ce l'hai già",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Pila AA",
+     "q": "1",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Tavola di rovere piallata 26 × 180 mm, lunga 1 m",
+     "q": "1, oppure gli avanzi del tavolino",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Listello di noce 30 × 10 mm, lungo 1 m",
+     "q": "1, basta per le farfalle di 4 orologi",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Listello di noce 10 × 5 mm, lungo 1 m",
+     "q": "1, basta per le tacche di 4 orologi",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Colla vinilica D3",
+     "q": "250 g",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Pannello di MDF 18 mm, 500 × 500 mm",
+     "q": "1, base di lavoro che riusi sempre",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vite M8 × 60 mm con dado e rondella larga",
+     "q": "1, perno della base di lavoro",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Viti 4 × 30 mm",
+     "q": "4, tengono fermo il legno da sotto",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vernice all'acqua trasparente opaca per mobili",
+     "q": "250 ml, tre mani",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Carta abrasiva grana 80, 120 e 240",
+     "q": "3 fogli per grana",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Vite 4 × 40 mm testa bombata Ø 8 mm, con tassello Ø 6 mm",
+     "q": "1, tassello adatto al tuo muro",
+     "p": null,
+     "d": false
+    },
+    {
+     "t": "Feltrini adesivi Ø 10 mm",
+     "q": "2, in basso dietro",
+     "p": null,
+     "d": false
+    }
+   ],
+   "steps": [
+    {
+     "t": "Misura filetto, corpo del motore e lancette",
+     "d": false
+    },
+    {
+     "t": "Scrivi le misure nel modello 3D",
+     "d": false
+    },
+    {
+     "t": "Prepara la base di lavoro in MDF",
+     "d": false
+    },
+    {
+     "t": "Taglia le farfalle e le otto tacche in noce",
+     "d": false
+    },
+    {
+     "t": "Unisci le due tavole di rovere, 24 ore di attesa",
+     "d": false
+    },
+    {
+     "t": "Traccia centro e ore, fora il centro",
+     "d": false
+    },
+    {
+     "t": "Prova una farfalla su uno scarto",
+     "d": false
+    },
+    {
+     "t": "Scava le sedi delle farfalle e le otto scanalature",
+     "d": false
+    },
+    {
+     "t": "Incolla farfalle e tacche, 24 ore di attesa",
+     "d": false
+    },
+    {
+     "t": "Pareggia il davanti con pialletto e carta",
+     "d": false
+    },
+    {
+     "t": "Taglia il cerchio, passate da 4 mm",
+     "d": false
+    },
+    {
+     "t": "Smussa il bordo davanti",
+     "d": false
+    },
+    {
+     "t": "Scava dietro la tasca del motore e prova il motore vero",
+     "d": false
+    },
+    {
+     "t": "Fresa l'asola e lo smusso largo dietro",
+     "d": false
+    },
+    {
+     "t": "Carteggia e vernicia, tre mani",
+     "d": false
+    },
+    {
+     "t": "Monta il motore e le lancette sulle 12",
+     "d": false
+    },
+    {
+     "t": "Appendilo e controlla che tenga",
+     "d": false
+    },
+    {
+     "t": "Fai le foto e decidi il prezzo",
+     "d": false
+    }
+   ],
+   "made": 1798196452558
+  }
+ },
+ "files": {
+  "foto-libreria-incastri": "foto/libreria.jpg",
+  "foto-libreria-orientale": "foto/libreria-orientale.jpg",
+  "foto-tavolino-cunei": "foto/tavolino.jpg",
+  "foto-orologio-parete": "foto/orologio.jpg"
+ }
+}
